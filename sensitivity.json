@@ -1,0 +1,41 @@
+{
+  "n_queries": 309,
+  "points": {
+    "tau_gate": [
+      {
+        "overall_acc": 0.6214,
+        "answerable_acc": 0.7979,
+        "clarify_abstain_acc": 0.3276,
+        "pct_escalated": 67.6,
+        "tokens_per_query": 282.7,
+        "diag_macro_f1": 0.465,
+        "gate_recall": 0.839,
+        "param": "tau_gate",
+        "value": 0.45,
+        "is_default": false
+      },
+      {
+        "overall_acc": 0.6084,
+        "answerable_acc": 0.7876,
+        "clarify_abstain_acc": 0.3103,
+        "pct_escalated": 76.4,
+        "tokens_per_query": 303.8,
+        "diag_macro_f1": 0.521,
+        "gate_recall": 0.932,
+        "param": "tau_gate",
+        "value": 0.55,
+        "is_default": false
+      }
+    ]
+  },
+  "defaults": {
+    "tau_gate": 0.639,
+    "tau_amb": 0.966,
+    "tau_miss": 0.607,
+    "tau_sim": 0.35,
+    "tau_lex": 0.3,
+    "delta_term": 0.05,
+    "tau_ce_rel": 0.1,
+    "tau_support": 0.0005
+  }
+}

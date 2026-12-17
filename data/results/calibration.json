@@ -1,0 +1,787 @@
+{
+  "fitted": {
+    "tau_gate": 0.6394980676844716,
+    "f1_gate": 0.9444444444444444,
+    "tau_amb": 0.9656627474604603,
+    "f1_amb": 0.5945945945945946,
+    "tau_miss": 0.6066810816526413,
+    "f1_miss": 0.8064516129032258,
+    "n_dev": 129
+  },
+  "rows": [
+    {
+      "type": "amb",
+      "mean_sim": 0.5518942276636759,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6196049451828003
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5226537187894186,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5055004954338074
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.6181163688500723,
+      "entropy": -0.0,
+      "best_interp_sim": 0.751573920249939
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5409369866053263,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5241619348526001
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8405962387720743,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8728295564651489
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.4557196299235026,
+      "entropy": -0.0,
+      "best_interp_sim": 0.4634498357772827
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.777255634466807,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7441291213035583
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.45502763986587524,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.3751991391181946
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.4386235972245534,
+      "entropy": 0.9502705392332347,
+      "best_interp_sim": 0.5152810215950012
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.4757518768310547,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7453308701515198
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.772536039352417,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8309909105300903
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7696579098701477,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8713748455047607
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5716468691825867,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.7436311841011047
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.15618874629338583,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.3660305142402649
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8162453969319662,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8450560569763184
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6199960311253866,
+      "entropy": -0.0,
+      "best_interp_sim": 0.774815559387207
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7720143795013428,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7938419580459595
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.20742139716943106,
+      "entropy": -0.0,
+      "best_interp_sim": 0.18762561678886414
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.38890935977300006,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.40237900614738464
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5191781123479208,
+      "entropy": -0.0,
+      "best_interp_sim": 0.64190673828125
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.23513024548689523,
+      "entropy": 0.9502705392332347,
+      "best_interp_sim": 0.3226223289966583
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.625001847743988,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6517385244369507
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5972323417663574,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5972456932067871
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6724230249722799,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7881228923797607
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7872889836629232,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8014287352561951
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.6182164549827576,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5980963706970215
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.20357459286848703,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.2721748948097229
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.48812898993492126,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6490892171859741
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.12633236621816954,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.26331228017807007
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.3571958939234416,
+      "entropy": 1.0549201679861442,
+      "best_interp_sim": 0.2990381121635437
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.47048747539520264,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5265103578567505
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7601794600486755,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8877017498016357
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7609073321024576,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8184734582901001
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7099638978640238,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7833382487297058
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7250891725222269,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7759901881217957
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.2573741674423218,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6189932823181152
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.4934145112832387,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.5358180403709412
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.6230623920758566,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5800544023513794
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.3762193222840627,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.4016171097755432
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8214110930760702,
+      "entropy": -0.0,
+      "best_interp_sim": 0.804843544960022
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.82292240858078,
+      "entropy": -0.0,
+      "best_interp_sim": 0.818697452545166
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.4216153621673584,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.5297958254814148
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.4022820790608724,
+      "entropy": 0.9502705392332347,
+      "best_interp_sim": 0.43879133462905884
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5647408465544382,
+      "entropy": 0.9502705392332347,
+      "best_interp_sim": 0.6017110347747803
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.40521350502967834,
+      "entropy": -0.0,
+      "best_interp_sim": 0.4652862846851349
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7419843673706055,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8011760115623474
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.1726185530424118,
+      "entropy": -0.0,
+      "best_interp_sim": 0.3178206980228424
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7184666991233826,
+      "entropy": -0.0,
+      "best_interp_sim": 0.825789213180542
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5296278794606527,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7120549082756042
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.39783379435539246,
+      "entropy": 0.6730116670092565,
+      "best_interp_sim": 0.6524189710617065
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5511557857195536,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.5429136753082275
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.756345252195994,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8040615320205688
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.2054460048675537,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.45953506231307983
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.7057129343350729,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6949783563613892
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5038903057575226,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7117382287979126
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7251484592755636,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.6646105051040649
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.12153251344958942,
+      "entropy": -0.0,
+      "best_interp_sim": 0.12030306458473206
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.40844208002090454,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.5928835868835449
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7324800491333008,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7881062030792236
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.49218066533406574,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5370646119117737
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.737470010916392,
+      "entropy": -0.0,
+      "best_interp_sim": 0.753728985786438
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7375781536102295,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8120146989822388
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.4862632950146993,
+      "entropy": 1.0549201679861442,
+      "best_interp_sim": 0.5946609377861023
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.2893785039583842,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.35114216804504395
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.49725528558095294,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.49368828535079956
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8191802104314169,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8152058124542236
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7811036705970764,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8022998571395874
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6993842522303263,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8397420644760132
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5037492314974467,
+      "entropy": 0.9502705392332347,
+      "best_interp_sim": 0.51108717918396
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.42093966404596966,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5669596195220947
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8004800081253052,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8372591733932495
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.6351481080055237,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.6397318840026855
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5880798995494843,
+      "entropy": 0.6730116670092565,
+      "best_interp_sim": 0.7019954919815063
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.4001145412524541,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6373736262321472
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7451274593671163,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8072565197944641
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7791992028554281,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8092442154884338
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.6230962077776591,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6378616094589233
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6677003900210062,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7599474191665649
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7528293331464132,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7791726589202881
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8261292378107706,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8785167932510376
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5356162190437317,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.6020581722259521
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8178563515345255,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8630967140197754
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7875035405158997,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8793963193893433
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5290365020434061,
+      "entropy": -0.0,
+      "best_interp_sim": 0.696711540222168
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7608044147491455,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8338576555252075
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.466093768676122,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.4519500434398651
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6506889263788859,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7770925760269165
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8160344163576762,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8302878737449646
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7123200496037801,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.6331083178520203
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.47717489798863727,
+      "entropy": 1.0549201679861442,
+      "best_interp_sim": 0.46585506200790405
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.763689398765564,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7580124139785767
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5467884739240011,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6392243504524231
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.48260030150413513,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.48816949129104614
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6283665796120962,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7100996971130371
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.6669127543767294,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6756852865219116
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.6336566805839539,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8151288032531738
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.13214854151010513,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.2949031889438629
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.4647699296474457,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6646698713302612
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.6178202827771505,
+      "entropy": 0.9502705392332347,
+      "best_interp_sim": 0.6450903415679932
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.24064733584721884,
+      "entropy": 1.3321790402101223,
+      "best_interp_sim": 0.3002815246582031
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7445713678995768,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7420752048492432
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.515441874663035,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5751413106918335
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.8201531966527303,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8157193660736084
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7909625967343649,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7995811104774475
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5530921220779419,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5885512828826904
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5145593782265981,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6335647106170654
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7614505290985107,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7882352471351624
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.08271557465195656,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.129592627286911
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7028696139653524,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6511592864990234
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.48829957842826843,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6153212785720825
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7322390278180441,
+      "entropy": -0.0,
+      "best_interp_sim": 0.754860520362854
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.5902602771917979,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8057464361190796
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6483775973320007,
+      "entropy": 0.6730116670092565,
+      "best_interp_sim": 0.7421094179153442
+    },
+    {
+      "type": "term",
+      "mean_sim": 0.5606469114621481,
+      "entropy": -0.0,
+      "best_interp_sim": 0.5562406182289124
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.16789199908574423,
+      "entropy": -0.0,
+      "best_interp_sim": 0.1579870879650116
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6648598909378052,
+      "entropy": 0.6730116670092565,
+      "best_interp_sim": 0.6037626266479492
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.4337817231814067,
+      "entropy": 1.0549201679861442,
+      "best_interp_sim": 0.6394385099411011
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.2886683940887451,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.34828895330429077
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7528193394343058,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8126977682113647
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6584112048149109,
+      "entropy": -0.0,
+      "best_interp_sim": 0.7539149522781372
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.7332515517870585,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8318440914154053
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.727044939994812,
+      "entropy": 0.6730116670092565,
+      "best_interp_sim": 0.7526693344116211
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.6800369421641032,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8090277910232544
+    },
+    {
+      "type": "stale",
+      "mean_sim": 0.808643639087677,
+      "entropy": 0.5004024235381879,
+      "best_interp_sim": 0.7757115364074707
+    },
+    {
+      "type": "none",
+      "mean_sim": 0.7695982257525126,
+      "entropy": -0.0,
+      "best_interp_sim": 0.8730858564376831
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.13471386084953943,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.18648894131183624
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.6845258673032125,
+      "entropy": -0.0,
+      "best_interp_sim": 0.6749299168586731
+    },
+    {
+      "type": "amb",
+      "mean_sim": 0.26794678966204327,
+      "entropy": 1.6094379124341005,
+      "best_interp_sim": 0.28846216201782227
+    },
+    {
+      "type": "miss",
+      "mean_sim": 0.5646090706189474,
+      "entropy": 0.6730116670092565,
+      "best_interp_sim": 0.49634575843811035
+    }
+  ]
+}
